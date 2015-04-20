@@ -1,3 +1,7 @@
+## Introduction
+A significant goal of the ... is enabling expanded research use of State Longitudinal Data Systems (SLDSs).
+One identified barrier to expanded research use of the SLDS-provided data is the lack of transparency of the record linkage system(s) employed. SLDSs currently act as a “black box”, delivering linked data sets, many times inter-agency, without any reporting on methods of linkage applied or the levels and types of linkage error encountered. What is needed, and what the researcher is missing, is a characterization of the inherent sources of linkage error and attendant potential systematic biases that occur during record linkage processes. Or, more simply put, researchers need to know how good or bad the linkage process was so that this knowledge can be factored in to whatever analyses they are conducting with the provided linked-data set.
+
 ## Research Problem
 Through six rounds of funding, spanning fiscal years 2005-2012, the U.S. Department of Education Institute of Education Sciences (IES) has distributed over $590,000,000 to 47 states, the District of Columbia, Puerto Rico, and the Virginia Islands, for the design, development, and deployment of state longitudinal data systems (SLDSs). The two stated goals of the grants made under this program are 1) to improve student learning and outcomes by helping states, districts, schools, educators, and other stakeholders make data-informed decisions; and 2) to facilitate research to increase student achievement and close achievement gaps. To achieve these goals, most SLDS systems have instituted different forms of record linkage, be they deterministic, probabilistic, or some hybrid approach of both, to bring together child information across state agencies. While there is evidence that progress is being made to achieve the former goal of using SLDS data to inform policy decisions, achievement of the latter goal of using SLDS data for student achievement research is progressing much more slowly.
 
@@ -12,4 +16,13 @@ Here within we shall endeavor to provide a characterization of the problem by fo
 1. What are the potential impacts of linkage error on subsequent statistical analyses of the linked data (e.g. using linked data in multiple regression analyses or multilevel modeling)?
 1. What linkage statistics need to be reported along with any linked data set in order to enable the researcher to compensate for any inherent error-based biases?
 
+## A Typical Probabilistic Linkage Process
 
+## Potential Error and Characterization per Step
+
+### Step 1
+#### Source of Error
+#### Characterization
+### Step 2
+#### Source of Error
+#### Characterization
